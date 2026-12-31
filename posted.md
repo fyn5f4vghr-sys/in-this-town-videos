@@ -14,3 +14,4 @@
 - 2026-12-31 | mannequins | In this town, someone must count the mannequins... 🕴️ | Instagram
 - 2026-12-31 | fridge letters | Something Wrote My Name at 3:26 AM... 🧲 | YouTube
 - 2026-12-31 | balloon | In this town, never follow the balloon... 🎈 | Instagram
+- 2026-12-31 | smart speaker | My Speaker Answered Someone at 2:52 AM... 🔵 | YouTube
