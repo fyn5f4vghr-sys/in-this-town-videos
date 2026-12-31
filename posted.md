@@ -6,3 +6,4 @@
 - 2026-12-31 | snowmen | In this town, every snowman must be broken before dark... ⛄
 - 2026-12-31 | scarecrows | In this town, you must never count the scarecrows... 🌾
 - 2026-12-31 | elevator button | In this town, one elevator button has no number... 🛗
+- 2026-12-31 | phone box | In this town, never answer the old phone box... ☎️
