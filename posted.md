@@ -8,3 +8,4 @@
 - 2026-12-31 | elevator button | In this town, one elevator button has no number... 🛗
 - 2026-12-31 | phone box | In this town, never answer the old phone box... ☎️
 - 2026-12-31 | hide and seek | In this town, nobody plays hide and seek... 🙈
+- 2026-12-31 | lighthouse | In this town, the lighthouse must never go out... 🌊
