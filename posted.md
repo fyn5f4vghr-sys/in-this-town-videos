@@ -12,3 +12,4 @@
 - 2026-12-31 | one doll | In this town, every house has one doll... 🎎
 - 2026-12-31 | drive thru | Someone Ordered at 2:34 AM... There Was No Car 🍔 | YouTube
 - 2026-12-31 | mannequins | In this town, someone must count the mannequins... 🕴️ | Instagram
+- 2026-12-31 | fridge letters | Something Wrote My Name at 3:26 AM... 🧲 | YouTube
