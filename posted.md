@@ -26,3 +26,4 @@
 - 2027-01-02 | 3am seat belt | My Car Beeped for a Seat Belt at 3:12 AM... I Was Alone 🚗 | Instagram
 - 2027-01-02 | printer page five | My Printer Turned On at 1:47 AM... Look at Page 5 🖨️ | YouTube
 - 2027-01-02 | fog bell | In this town, the fog bell must never ring three times... 🔔 | Instagram
+- 2027-01-02 | huss tent | Something Ran Around My Tent at 2:27 AM... Huss, Huss, Huss ⛺ | YouTube
