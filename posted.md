@@ -23,3 +23,4 @@
 - 2027-01-01 | washer seven | Washer 7 Started by Itself at 2:08 AM... I Was Alone 🧺 | YouTube
 - 2027-01-01 | fair game | In this town, nobody wins the ring game... 🎪 | Instagram
 - 2027-01-02 | huss tower radio | My Radio Started Breathing at 2:19 AM... I Was Alone 📻 | YouTube
+- 2027-01-02 | 3am seat belt | My Car Beeped for a Seat Belt at 3:12 AM... I Was Alone 🚗 | Instagram
